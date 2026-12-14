@@ -3,9 +3,9 @@
 # -----------------------------------------------------------------------------
 
 title: Steffen Frenzel # the website title (if blank, full name will be used instead)
-first_name: Steffen
+first_name:
 middle_name:
-last_name: Frenzel
+last_name:
 contact_note: >
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   PhD Student in Computational Linguistics at the University of Potsdam.
